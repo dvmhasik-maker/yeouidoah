@@ -73,8 +73,8 @@ export const DEPARTMENTS = [
     title: "치과",
     emoji: "🦷",
     items: [
-      "고양이 구내염 (LPGS)",
-      "고양이 치아 흡수성 병변 (FORL)",
+      "고양이 만성 치은구내염 (FCGS)",
+      "치아흡수 (TR)",
       "레진 및 발치",
       "치은염",
       "치첨농양",
